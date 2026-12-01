@@ -4,8 +4,7 @@
 
 > **<!-- n-profiles:start -->17<!-- n-profiles:end --> agent profiles for Mistral Vibe CLI: <!-- n-primary:start -->13<!-- n-primary:end --> you switch into, <!-- n-subagents:start -->4<!-- n-subagents:end --> you delegate to. Copy a file, or point Vibe CLI at the folder. Every one of them prepares work for a person to decide on.**
 
-[![Licence: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-<!-- badge-profiles:start -->[![Profiles](https://img.shields.io/badge/profiles-17-blue)](.vibe/agents/)<!-- badge-profiles:end -->
+[![Licence: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) <!-- badge-profiles:start -->[![Profiles](https://img.shields.io/badge/profiles-17-blue)](.vibe/agents/)<!-- badge-profiles:end -->
 [![Verified against](https://img.shields.io/badge/verified%20against-mistral--vibe%202.5.0-green)](https://github.com/mistralai/mistral-vibe)
 
 Not affiliated with, or endorsed by, Mistral AI. Every claim below was read from the loader's source or proven by running it, unless it says it comes from Mistral's release notes. The version is named because these are implementation details, and implementation details move.
