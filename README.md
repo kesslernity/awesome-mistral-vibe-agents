@@ -14,7 +14,7 @@ Not affiliated with, or endorsed by, Mistral AI. Every claim below was read from
 
 **Start here, free:** [AI Exit Drill, free sample](https://store.kesslernity.com/l/ai-exit-drill-sample?utm_source=github&utm_medium=readme&utm_campaign=amv_agents&utm_content=first_screen_free): practise switching AI vendors before your contract is renewed.
 
-**Rolling Mistral Vibe out?** [When Not to Use AI](https://store.kesslernity.com/l/nusvz/WHENNOT26?utm_source=github&utm_medium=readme&utm_campaign=amv_agents&utm_content=first_screen_paid) is the decision framework your teams need whichever model they run. Use code WHENNOT26 for 15% off until 31 December 2026: $24.65.
+**Rolling Mistral Vibe out?** [When Not to Use AI](https://store.kesslernity.com/l/nusvz?utm_source=github&utm_medium=readme&utm_campaign=amv_agents&utm_content=first_screen_paid) is the decision framework your teams need whichever model they run.
 
 **On other platforms:** [103 Copilot Studio agents](https://github.com/kesslernity/awesome-copilot-studio-agents?utm_source=github&utm_medium=readme&utm_campaign=amv_agents&utm_content=sibling_copilot) · [the same roles on Copilot and Mistral, side by side](https://github.com/kesslernity/agent-desks?utm_source=github&utm_medium=readme&utm_campaign=amv_agents&utm_content=sibling_desks)
 
